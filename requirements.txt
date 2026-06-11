@@ -1,0 +1,13 @@
+langchain_community
+pypdf
+langchain
+langchain-text-splitters
+sentence-transformers
+pymongo
+groq
+python-dotenv
+jupyter
+ipykernel
+langchain-huggingface
+langgraph
+faiss-cpu
